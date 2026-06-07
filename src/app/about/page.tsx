@@ -9,7 +9,7 @@ export default function AboutPage() {
       <main>
         {/* Hero */}
         <section className="relative overflow-hidden py-32">
-          <div className="absolute inset-0 bg-gradient-to-b from-purple-50 via-white to-purple-100" />
+          <div className="absolute inset-0 bg-linear-to-b from-purple-50 via-white to-purple-100" />
 
           <div className="container relative mx-auto px-6 text-center">
             <span className="rounded-full bg-primary/10 px-4 py-2 text-sm font-medium text-primary">
